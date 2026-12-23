@@ -2,8 +2,6 @@
 
 I'm a web and mobile developer studying Computer Science (Software Engineering) at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA). I build role-based web and mobile apps with Laravel, Next.js, React Native, Flutter and Supabase.
 
-🔎 **Open to software engineering internships, February to August 2027.**
-
 ## Projects
 
 | Project | What it does | Built with |
